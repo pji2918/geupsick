@@ -14,7 +14,7 @@ dependencies:
   flutter_localizations:
     sdk: flutter
   google_fonts: ^9.0.0
-  http: ^1.6.0
+  http: ^1.7.0
   intl: ^0.20.3
   langchain: ^0.9.0
   langchain_anthropic: ^0.4.0
